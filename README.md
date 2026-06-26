@@ -14,6 +14,11 @@ you're on NVIDIA + Linux, this repo is for you.
 > so it only works because **NVIDIA's driver engages DSC** (Display Stream Compression). Confirmed
 > via the monitor's on-screen menu: **DSC On, 10 bpc.**
 
+> **Tested on:** CachyOS (Arch-based), NVIDIA RTX 3080 (nvidia-open), KDE Plasma/Wayland, limine.
+> `drm.edid_firmware` is a Linux **kernel** feature, so the method works on any distro/bootloader
+> (Fedora/dracut, Debian/initramfs-tools, GRUB, systemd-boot…) — those paths are documented below
+> but not independently verified.
+
 ---
 
 ## Was this you?
