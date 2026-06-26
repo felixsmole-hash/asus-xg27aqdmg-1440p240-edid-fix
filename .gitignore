@@ -1,0 +1,12 @@
+# Never commit raw / un-scrubbed EDID dumps — they contain your monitor's real serial number.
+*.raw
+raw_*.bin
+*-unscrubbed.bin
+monitor.bin
+my-edid*.bin
+
+# scratch
+*.tmp
+*.bak
+*.bak.*
+__pycache__/
